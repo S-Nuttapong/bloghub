@@ -1,0 +1,11 @@
+[build]
+  command = "yarn build && mkdir -p site/dist site/src/assets/images && cp index.html site/ && cp dist/main.js site/dist/ && cp src/assets/images/AppLogo.svg site/src/assets/images/"
+  publish = "site"
+
+[build.environment]
+  NODE_VERSION = "16"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,3 +1,6 @@
 node_modules
 dist
 update.sh
+# Netlify
+.netlify
+site

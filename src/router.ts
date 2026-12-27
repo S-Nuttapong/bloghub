@@ -36,7 +36,7 @@ const routes = [
 ]
 
 export const router = createRouter({
-  history: createWebHistory(process.env.NODE_ENV === 'production' ? 'bloghub' : ''),
+  history: createWebHistory(),
   routes
 })
 
